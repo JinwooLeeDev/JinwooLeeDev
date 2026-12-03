@@ -21,25 +21,35 @@ Java와 Spring Boot를 중심으로 웹 서비스를 개발하고 있습니다.
 
 <div align="center">
 
-**Backend**
+### Backend
 
 <img src="https://skillicons.dev/icons?i=java,spring,gradle&theme=dark" />
 
-**Database**
+`Java` · `Spring Boot` · `Spring MVC` · `Spring Data JPA` · `Gradle`
+
+### Database
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" />
 
-**Frontend**
+`MySQL` · `MariaDB` · `PostgreSQL` · `JDBC` · `Hibernate`
+
+### Frontend
 
 <img src="https://skillicons.dev/icons?i=react,js,html,css&theme=dark" />
 
-**Infrastructure**
+`React` · `JavaScript` · `HTML5` · `CSS3` · `JSP` · `Mustache`
+
+### Infrastructure
 
 <img src="https://skillicons.dev/icons?i=aws,docker,nginx,linux&theme=dark" />
 
-**Tools & Collaboration**
+`AWS EC2` · `AWS ECR` · `Docker` · `Docker Compose` · `Nginx` · `Linux`
+
+### Tools & Collaboration
 
 <img src="https://skillicons.dev/icons?i=git,github,idea,vscode&theme=dark" />
+
+`Git` · `GitHub` · `IntelliJ IDEA` · `VS Code` · `GitHub Pull Requests`
 
 </div>
 
@@ -79,46 +89,50 @@ Java와 Spring Boot를 중심으로 웹 서비스를 개발하고 있습니다.
 
 ---
 
-### 🍗 ChickenWiki
+### 🗺️ Plan It — Travel Planner
 
-**치킨 메뉴 정보 및 리뷰 플랫폼**
+**지도 기반 여행 일정 관리 및 공유 서비스**
 
-`2인 사이드 프로젝트`
+`개인 개발 중심 프로젝트` · `JSP 기반 웹 애플리케이션`
 
-> 여러 치킨 브랜드의 메뉴 정보를 한곳에서 확인하고, 메뉴별 리뷰와 평점을 남길 수 있는 웹 서비스입니다.
+> Google Maps를 활용하여 여행 장소를 탐색하고, 날짜별 일정을 구성하거나 다른 사용자와 여행 계획을 공유할 수 있는 서비스입니다.
 
 **Tech Stack**
 
-`Java 21` `Spring Boot` `React` `JPA` `PostgreSQL` `Supabase`
+`Java` `JSP` `JDBC` `MariaDB` `JavaScript` `Google Maps API` `Apache Tomcat`
 
-**My Contributions**
+**Main Features & Contributions**
 
-- React 기반 전체 프론트엔드 개발
-- REST API 연동 및 주요 서비스 기능 구현
-- 로그인 상태 관리 및 인증 요청 처리
-- 메뉴 검색, 상세 조회 및 리뷰 관련 기능 구현
-- GitHub Pull Request 기반 협업 및 코드 통합
+- Google Maps 및 Places API를 활용한 장소 검색 기능 구현
+- 장소 유형, 검색 반경, 평점 등의 조건을 적용한 지도 기반 검색
+- 여행 일정 생성 및 날짜별 장소·메모 관리
+- 저장된 여행 일정 조회 및 수정 기능 구현
+- 여행 공유 게시판 및 다른 사용자의 일정 복사 기능 구현
+- JSP, JDBC 기반 데이터 조회·저장 및 세션 로그인 처리
 
 **Project Links**
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/JinwooLeeDev/ChickenWiki)
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/JinwooLeeDev/Travel_Planner_PlanIt)
 
 ---
 
 ## 🔍 Engineering Experience
 
-기능 구현뿐만 아니라 문제의 원인을 분석하고,  
+단순한 기능 구현뿐만 아니라 문제의 원인을 분석하고,  
 해결 방법을 비교하며 개선하는 과정을 중요하게 생각합니다.
 
 | Area | Experience |
 |:---|:---|
-| **Backend** | Spring Boot 기반 웹 서비스 및 REST API 개발 |
+| **Backend Development** | Spring Boot, JSP 기반 웹 서비스 및 REST API 개발 |
+| **Database** | JPA, JDBC를 활용한 데이터 영속성 관리 |
 | **Authentication** | 세션 기반 인증·인가 및 사용자 권한 관리 |
 | **Exception Handling** | 전역 예외 처리 및 공통 오류 응답 설계 |
 | **Infrastructure** | AWS EC2, Docker, Nginx 기반 서비스 배포 |
 | **Performance** | curl 및 TTFB를 활용한 네트워크 지연 분석 |
-| **External API** | 외부 API 연동 및 동적 콘텐츠 자동 번역 |
-| **Collaboration** | 팀 프로젝트 리딩, PR 검토 및 코드 충돌 해결 |
+| **External API** | Google Maps, Gemini 등 외부 API 연동 |
+| **Collaboration** | 팀 프로젝트 리딩, Pull Request 검토 및 코드 통합 |
+
+자세한 기술적 의사결정과 트러블슈팅은 프로젝트별 기술 문서에서 확인할 수 있습니다.
 
 ---
 
@@ -136,13 +150,9 @@ Java와 Spring Boot를 중심으로 웹 서비스를 개발하고 있습니다.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=JinwooLeeDev&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+GitHub에서 실제 커밋 및 기여 내역을 확인할 수 있습니다.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JinwooLeeDev&layout=compact&theme=github_dark&hide_border=true" height="165" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=JinwooLeeDev&theme=github-dark-blue&hide_border=true" />
+[![GitHub Activity](https://img.shields.io/badge/View-GitHub_Contributions-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JinwooLeeDev?tab=overview&from=2026-12-01&to=2026-12-31)
 
 </div>
 
